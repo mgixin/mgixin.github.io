@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
+  <id>https://mymagicbuddies.com/collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="https://mymagicbuddies.com/collections/all"/>
+  <link rel="self" type="application/atom+xml" href="https://mymagicbuddies.com/collections/thanks.atom"/>
+  <title>MAGIC GLOBE</title>
+  <updated>2022-03-21T01:57:41-07:00</updated>
+  <author>
+    <name>MAGIC GLOBE</name>
+  </author>
+  <entry>
+    <id>https://mymagicbuddies.com/products/7479625515159</id>
+    <published>2022-03-21T01:57:41-07:00</published>
+    <updated>2022-03-21T01:57:41-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://mymagicbuddies.com/products/cm040"/>
+    <title>Toni Loves Donut</title>
+    <s:type>Drinkware</s:type>
+    <s:vendor>MAGIC GLOBE</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0492/8149/9287/products/lg_item_1737_01.jpg?v=1656986708"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>MAGIC GLOBE<br>
+        <strong>Type: </strong>Drinkware<br>
+        <strong>Price: </strong>
+            24.95
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><span style="color: #ff8000;">No matter how low you’re feeling, Toni is ready to cheer you up! A daring fashionista, Toni has just the  decorative donut skirt to say, “Thank You!”</span></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Thanks</s:tag>
+    <s:tag>Toni</s:tag>
+    <s:variant>
+      <id>https://mymagicbuddies.com/products/7479625515159</id>
+      <title>Default Title</title>
+      <s:price currency="USD">24.95</s:price>
+      <s:sku>IN-SCC-CM040</s:sku>
+      <s:grams>363</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://mymagicbuddies.com/products/7479614570647</id>
+    <published>2022-03-21T01:46:03-07:00</published>
+    <updated>2022-03-21T01:46:03-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://mymagicbuddies.com/products/cm039"/>
+    <title>Bebe Merci</title>
+    <s:type>Drinkware</s:type>
+    <s:vendor>MAGIC GLOBE</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0492/8149/9287/products/lg_item_1736_01.jpg?v=1651826504"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>MAGIC GLOBE<br>
+        <strong>Type: </strong>Drinkware<br>
+        <strong>Price: </strong>
+            24.95
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><span style="color: #ff8000;">Bebe might be full of mischief, but they always stop to say “Sorry,” and “Merci.” And as we speak, they’re off to their next adventure!</span></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Bebe</s:tag>
+    <s:tag>Thanks</s:tag>
+    <s:variant>
+      <id>https://mymagicbuddies.com/products/7479614570647</id>
+      <title>Default Title</title>
+      <s:price currency="USD">24.95</s:price>
+      <s:sku>IN-SCC-CM039</s:sku>
+      <s:grams>363</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://mymagicbuddies.com/products/7479612670103</id>
+    <published>2022-03-21T01:42:24-07:00</published>
+    <updated>2022-03-21T01:42:24-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://mymagicbuddies.com/products/cm038"/>
+    <title>Biggy Thanks</title>
+    <s:type>Drinkware</s:type>
+    <s:vendor>MAGIC GLOBE</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0492/8149/9287/products/lg_item_1735_01.jpg?v=1651826541"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>MAGIC GLOBE<br>
+        <strong>Type: </strong>Drinkware<br>
+        <strong>Price: </strong>
+            24.95
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><span style="color: #ff8000;">Don’t let the teeth intimidate you, Biggy just loves to smile! This sweetheart wants to remind you to practice mindfulness and gratitude everyday.</span></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Thanks</s:tag>
+    <s:variant>
+      <id>https://mymagicbuddies.com/products/7479612670103</id>
+      <title>Default Title</title>
+      <s:price currency="USD">24.95</s:price>
+      <s:sku>IN-SCC-CM038</s:sku>
+      <s:grams>363</s:grams>
+    </s:variant>
+  </entry>
+</feed>

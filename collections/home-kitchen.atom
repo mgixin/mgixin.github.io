@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
+  <id>https://mymagicbuddies.com/collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="https://mymagicbuddies.com/collections/all"/>
+  <link rel="self" type="application/atom+xml" href="https://mymagicbuddies.com/collections/home-kitchen.atom"/>
+  <title>MAGIC GLOBE</title>
+  <updated>2024-01-09T02:09:46-08:00</updated>
+  <author>
+    <name>MAGIC GLOBE</name>
+  </author>
+  <entry>
+    <id>https://mymagicbuddies.com/products/8159606505623</id>
+    <published>2024-01-09T02:09:46-08:00</published>
+    <updated>2024-01-09T02:09:46-08:00</updated>
+    <link rel="alternate" type="text/html" href="https://mymagicbuddies.com/products/magic-buddies-cartoon-crew-socks"/>
+    <title>Magic Buddies Cartoon Crew Socks</title>
+    <s:type>socks</s:type>
+    <s:vendor>MAGIC BUDDIES</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0492/8149/9287/files/49.jpg?v=1705047542"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>MAGIC BUDDIES<br>
+        <strong>Type: </strong>socks<br>
+        <strong>Price: </strong>
+            12.95
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p data-mce-fragment="1"><strong data-mce-fragment="1">【Pre-Sale Order】- Product Ship in 60 Days.</strong></p>
+<p data-mce-fragment="1">· Durable but Soft Fabric Blend, Fit shoe sizes 4 to 9</p>
+<p data-mce-fragment="1">· Just the right thickness for year-round wear</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://mymagicbuddies.com/products/8159606505623</id>
+      <title>Yellow Toni</title>
+      <s:price currency="USD">12.95</s:price>
+      <s:sku>MB-SOCK001A</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://mymagicbuddies.com/products/8159606505623</id>
+      <title>Black Chip</title>
+      <s:price currency="USD">12.95</s:price>
+      <s:sku>MB-SOCK001B</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://mymagicbuddies.com/products/8159606505623</id>
+      <title>Red Bebe</title>
+      <s:price currency="USD">12.95</s:price>
+      <s:sku>MB-SOCK001C</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://mymagicbuddies.com/products/8159606505623</id>
+      <title>Green Teddi</title>
+      <s:price currency="USD">12.95</s:price>
+      <s:sku>MB-SOCK001D</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://mymagicbuddies.com/products/8159606505623</id>
+      <title>Pink Jing &amp; Button</title>
+      <s:price currency="USD">12.95</s:price>
+      <s:sku>MB-SOCK001E</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://mymagicbuddies.com/products/8159594610839</id>
+    <published>2024-01-09T01:20:10-08:00</published>
+    <updated>2024-01-09T01:20:10-08:00</updated>
+    <link rel="alternate" type="text/html" href="https://mymagicbuddies.com/products/magic-buddies-cotton-tote-bag"/>
+    <title>Magic Buddies Cotton Tote Bag</title>
+    <s:type>bag</s:type>
+    <s:vendor>MAGIC BUDDIES</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0492/8149/9287/files/43.jpg?v=1705047416"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>MAGIC BUDDIES<br>
+        <strong>Type: </strong>bag<br>
+        <strong>Price: </strong>
+            16.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p data-mce-fragment="1"><strong data-mce-fragment="1">【Pre-Sale Order】- Product Ship in 30 Days.</strong></p>
+<p data-mce-fragment="1">·Height 15.7'', Wide 19.7'', Bottom width 5.1''</p>
+<p data-mce-fragment="1">· Reusable, Sturdy, Big enough for your shopping, School, Grocery, Gym</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://mymagicbuddies.com/products/8159594610839</id>
+      <title>Toni</title>
+      <s:price currency="USD">16.99</s:price>
+      <s:sku>MB-Bag001A</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://mymagicbuddies.com/products/8159594610839</id>
+      <title>Teddi</title>
+      <s:price currency="USD">16.99</s:price>
+      <s:sku>MB-Bag001B</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://mymagicbuddies.com/products/8159594610839</id>
+      <title>Jing &amp; Button</title>
+      <s:price currency="USD">16.99</s:price>
+      <s:sku>MB-Bag001C</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://mymagicbuddies.com/products/8159012880535</id>
+    <published>2024-01-08T02:10:23-08:00</published>
+    <updated>2024-01-08T02:10:23-08:00</updated>
+    <link rel="alternate" type="text/html" href="https://mymagicbuddies.com/products/2-pack-17oz-plastic-wine-glass"/>
+    <title>2 Pack 17oz Plastic Wine Glass</title>
+    <s:type>wine cup</s:type>
+    <s:vendor>MAGIC BUDDIES</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0492/8149/9287/files/37.jpg?v=1705048510"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>MAGIC BUDDIES<br>
+        <strong>Type: </strong>wine cup<br>
+        <strong>Price: </strong>
+            15.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p data-mce-fragment="1"><strong data-mce-fragment="1">【Pre-Sale Order】- Product Ship in 30 Days.</strong></p>
+<p data-mce-fragment="1">·BPA-Free, and Crystal Clear. </p>
+<p data-mce-fragment="1">· Feel free to cheers! It's shatterproof!</p>
+<p data-mce-fragment="1"><br></p>
+<p data-mce-fragment="1"> </p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Bonbon</s:tag>
+    <s:tag>Teddi</s:tag>
+    <s:tag>Toni</s:tag>
+    <s:variant>
+      <id>https://mymagicbuddies.com/products/8159012880535</id>
+      <title>Toni the cat</title>
+      <s:price currency="USD">15.99</s:price>
+      <s:sku>MB-CUP001A</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://mymagicbuddies.com/products/8159012880535</id>
+      <title>Teddi the bear</title>
+      <s:price currency="USD">15.99</s:price>
+      <s:sku>MB-CUP001B</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://mymagicbuddies.com/products/8159012880535</id>
+      <title>Bonbon the rabbit</title>
+      <s:price currency="USD">15.99</s:price>
+      <s:sku>MB-CUP001C</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://mymagicbuddies.com/products/8158983291031</id>
+    <published>2024-01-07T23:35:44-08:00</published>
+    <updated>2024-01-07T23:35:44-08:00</updated>
+    <link rel="alternate" type="text/html" href="https://mymagicbuddies.com/products/magic-buddies-17-oz-stainless-steel-insulated-water-wottle"/>
+    <title>Magic Buddies 17 Oz Stainless Steel Insulated Water Wottle</title>
+    <s:type>water bottle</s:type>
+    <s:vendor>MAGIC BUDDIES</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0492/8149/9287/files/29.jpg?v=1705046250"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>MAGIC BUDDIES<br>
+        <strong>Type: </strong>water bottle<br>
+        <strong>Price: </strong>
+            15.90
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><strong>【Pre-Sale Order】- Product Ship in 30 Days.</strong></p>
+<p>·BPA-Free, Eco-friendly, Rust proof and Leak proof.  </p>
+<p>·Keep your drinks ice cold for 24 hours and hot for 12 hours. </p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://mymagicbuddies.com/products/8158983291031</id>
+      <title>Blue</title>
+      <s:price currency="USD">15.90</s:price>
+      <s:sku>MB-SP001A</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://mymagicbuddies.com/products/8158983291031</id>
+      <title>Black</title>
+      <s:price currency="USD">15.90</s:price>
+      <s:sku>MB-SP001B</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://mymagicbuddies.com/products/8158983291031</id>
+      <title>Purple</title>
+      <s:price currency="USD">15.90</s:price>
+      <s:sku>MB-SP001C</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://mymagicbuddies.com/products/8158983291031</id>
+      <title>Brown</title>
+      <s:price currency="USD">15.90</s:price>
+      <s:sku>MB-SP001D</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+</feed>

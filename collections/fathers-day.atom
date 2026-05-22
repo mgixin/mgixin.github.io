@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
+  <id>https://mymagicbuddies.com/collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="https://mymagicbuddies.com/collections/all"/>
+  <link rel="self" type="application/atom+xml" href="https://mymagicbuddies.com/collections/fathers-day.atom"/>
+  <title>MAGIC GLOBE</title>
+  <updated>2022-07-10T23:44:16-07:00</updated>
+  <author>
+    <name>MAGIC GLOBE</name>
+  </author>
+  <entry>
+    <id>https://mymagicbuddies.com/products/7684810408087</id>
+    <published>2022-07-10T23:44:16-07:00</published>
+    <updated>2022-07-10T23:44:16-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://mymagicbuddies.com/products/daddy-and-teddi"/>
+    <title>Daddy and Teddi</title>
+    <s:type></s:type>
+    <s:vendor>MAGIC GLOBE</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0492/8149/9287/files/cm044aaa.jpg?v=1689761253"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>MAGIC GLOBE<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            29.95
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><span style="color: #ff8000;">Teddi believes... A Fun, Strong, Kind, and Sweet Dad makes the Best Dad! This unique item, allows you to record a 60 second personal message.</span></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>cup</s:tag>
+    <s:tag>father&apos;s day</s:tag>
+    <s:tag>Teddi</s:tag>
+    <s:variant>
+      <id>https://mymagicbuddies.com/products/7684810408087</id>
+      <title>Default Title</title>
+      <s:price currency="USD">29.95</s:price>
+      <s:sku>IN-SCC-CM044</s:sku>
+      <s:grams>363</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://mymagicbuddies.com/products/7469848592535</id>
+    <published>2022-06-02T00:43:05-07:00</published>
+    <updated>2022-06-02T00:43:05-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://mymagicbuddies.com/products/cm045"/>
+    <title>#1 Daddy</title>
+    <s:type>Drinkware</s:type>
+    <s:vendor>MAGIC GLOBE</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0492/8149/9287/products/lg_item_1742_01.jpg?v=1656317172"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>MAGIC GLOBE<br>
+        <strong>Type: </strong>Drinkware<br>
+        <strong>Price: </strong>
+            24.95
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><span style="color: #d54d4d;">The father hippo is holding a championship trophy. Every kids has their NO.1 Daddy! Tell your father who's the best dad ever!</span><br></p>
+<p><span style="color: #ff8000; size: 12px;"><strong>* 300ml rainbow-colored glass with a decorated base</strong></span></p>
+<p><strong><span style="color: #ff8000; size: 12px;">* Looks like a snow globe</span></strong></p>
+<p><strong><span style="color: #ff8000; size: 12px;">* Use it as a wine glass and decor</span></strong></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Baobao</s:tag>
+    <s:tag>cup</s:tag>
+    <s:tag>father&apos;s day</s:tag>
+    <s:variant>
+      <id>https://mymagicbuddies.com/products/7469848592535</id>
+      <title>Default Title</title>
+      <s:price currency="USD">24.95</s:price>
+      <s:sku>IN-SCC-CM045</s:sku>
+      <s:grams>363</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://mymagicbuddies.com/products/7469852164247</id>
+    <published>2022-03-13T20:29:28-07:00</published>
+    <updated>2022-03-13T20:29:28-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://mymagicbuddies.com/products/cm046"/>
+    <title>Manuka and Nunu on Bananas</title>
+    <s:type>Drinkware</s:type>
+    <s:vendor>MAGIC GLOBE</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0492/8149/9287/products/lg_item_1743_01.jpg?v=1656986624"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>MAGIC GLOBE<br>
+        <strong>Type: </strong>Drinkware<br>
+        <strong>Price: </strong>
+            24.95
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><span style="color: #ff8000;">Manuka is very good at sleeping. He is going to teach this skill to his son Nunu. Today's lesson is "How to sleep on bananas".</span></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>father&apos;s day</s:tag>
+    <s:variant>
+      <id>https://mymagicbuddies.com/products/7469852164247</id>
+      <title>Default Title</title>
+      <s:price currency="USD">24.95</s:price>
+      <s:sku>IN-SCC-CM046</s:sku>
+      <s:grams>363</s:grams>
+    </s:variant>
+  </entry>
+</feed>

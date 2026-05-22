@@ -1,0 +1,954 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
+  <id>https://mymagicbuddies.com/collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="https://mymagicbuddies.com/collections/all"/>
+  <link rel="self" type="application/atom+xml" href="https://mymagicbuddies.com/collections/characters.atom"/>
+  <title>MAGIC GLOBE</title>
+  <updated>2024-01-09T02:09:46-08:00</updated>
+  <author>
+    <name>MAGIC GLOBE</name>
+  </author>
+  <entry>
+    <id>https://mymagicbuddies.com/products/8159606505623</id>
+    <published>2024-01-09T02:09:46-08:00</published>
+    <updated>2024-01-09T02:09:46-08:00</updated>
+    <link rel="alternate" type="text/html" href="https://mymagicbuddies.com/products/magic-buddies-cartoon-crew-socks"/>
+    <title>Magic Buddies Cartoon Crew Socks</title>
+    <s:type>socks</s:type>
+    <s:vendor>MAGIC BUDDIES</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0492/8149/9287/files/49.jpg?v=1705047542"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>MAGIC BUDDIES<br>
+        <strong>Type: </strong>socks<br>
+        <strong>Price: </strong>
+            12.95
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p data-mce-fragment="1"><strong data-mce-fragment="1">【Pre-Sale Order】- Product Ship in 60 Days.</strong></p>
+<p data-mce-fragment="1">· Durable but Soft Fabric Blend, Fit shoe sizes 4 to 9</p>
+<p data-mce-fragment="1">· Just the right thickness for year-round wear</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://mymagicbuddies.com/products/8159606505623</id>
+      <title>Yellow Toni</title>
+      <s:price currency="USD">12.95</s:price>
+      <s:sku>MB-SOCK001A</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://mymagicbuddies.com/products/8159606505623</id>
+      <title>Black Chip</title>
+      <s:price currency="USD">12.95</s:price>
+      <s:sku>MB-SOCK001B</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://mymagicbuddies.com/products/8159606505623</id>
+      <title>Red Bebe</title>
+      <s:price currency="USD">12.95</s:price>
+      <s:sku>MB-SOCK001C</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://mymagicbuddies.com/products/8159606505623</id>
+      <title>Green Teddi</title>
+      <s:price currency="USD">12.95</s:price>
+      <s:sku>MB-SOCK001D</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://mymagicbuddies.com/products/8159606505623</id>
+      <title>Pink Jing &amp; Button</title>
+      <s:price currency="USD">12.95</s:price>
+      <s:sku>MB-SOCK001E</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://mymagicbuddies.com/products/8159594610839</id>
+    <published>2024-01-09T01:20:10-08:00</published>
+    <updated>2024-01-09T01:20:10-08:00</updated>
+    <link rel="alternate" type="text/html" href="https://mymagicbuddies.com/products/magic-buddies-cotton-tote-bag"/>
+    <title>Magic Buddies Cotton Tote Bag</title>
+    <s:type>bag</s:type>
+    <s:vendor>MAGIC BUDDIES</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0492/8149/9287/files/43.jpg?v=1705047416"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>MAGIC BUDDIES<br>
+        <strong>Type: </strong>bag<br>
+        <strong>Price: </strong>
+            16.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p data-mce-fragment="1"><strong data-mce-fragment="1">【Pre-Sale Order】- Product Ship in 30 Days.</strong></p>
+<p data-mce-fragment="1">·Height 15.7'', Wide 19.7'', Bottom width 5.1''</p>
+<p data-mce-fragment="1">· Reusable, Sturdy, Big enough for your shopping, School, Grocery, Gym</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://mymagicbuddies.com/products/8159594610839</id>
+      <title>Toni</title>
+      <s:price currency="USD">16.99</s:price>
+      <s:sku>MB-Bag001A</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://mymagicbuddies.com/products/8159594610839</id>
+      <title>Teddi</title>
+      <s:price currency="USD">16.99</s:price>
+      <s:sku>MB-Bag001B</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://mymagicbuddies.com/products/8159594610839</id>
+      <title>Jing &amp; Button</title>
+      <s:price currency="USD">16.99</s:price>
+      <s:sku>MB-Bag001C</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://mymagicbuddies.com/products/8159012880535</id>
+    <published>2024-01-08T02:10:23-08:00</published>
+    <updated>2024-01-08T02:10:23-08:00</updated>
+    <link rel="alternate" type="text/html" href="https://mymagicbuddies.com/products/2-pack-17oz-plastic-wine-glass"/>
+    <title>2 Pack 17oz Plastic Wine Glass</title>
+    <s:type>wine cup</s:type>
+    <s:vendor>MAGIC BUDDIES</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0492/8149/9287/files/37.jpg?v=1705048510"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>MAGIC BUDDIES<br>
+        <strong>Type: </strong>wine cup<br>
+        <strong>Price: </strong>
+            15.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p data-mce-fragment="1"><strong data-mce-fragment="1">【Pre-Sale Order】- Product Ship in 30 Days.</strong></p>
+<p data-mce-fragment="1">·BPA-Free, and Crystal Clear. </p>
+<p data-mce-fragment="1">· Feel free to cheers! It's shatterproof!</p>
+<p data-mce-fragment="1"><br></p>
+<p data-mce-fragment="1"> </p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Bonbon</s:tag>
+    <s:tag>Teddi</s:tag>
+    <s:tag>Toni</s:tag>
+    <s:variant>
+      <id>https://mymagicbuddies.com/products/8159012880535</id>
+      <title>Toni the cat</title>
+      <s:price currency="USD">15.99</s:price>
+      <s:sku>MB-CUP001A</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://mymagicbuddies.com/products/8159012880535</id>
+      <title>Teddi the bear</title>
+      <s:price currency="USD">15.99</s:price>
+      <s:sku>MB-CUP001B</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://mymagicbuddies.com/products/8159012880535</id>
+      <title>Bonbon the rabbit</title>
+      <s:price currency="USD">15.99</s:price>
+      <s:sku>MB-CUP001C</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://mymagicbuddies.com/products/8158983291031</id>
+    <published>2024-01-07T23:35:44-08:00</published>
+    <updated>2024-01-07T23:35:44-08:00</updated>
+    <link rel="alternate" type="text/html" href="https://mymagicbuddies.com/products/magic-buddies-17-oz-stainless-steel-insulated-water-wottle"/>
+    <title>Magic Buddies 17 Oz Stainless Steel Insulated Water Wottle</title>
+    <s:type>water bottle</s:type>
+    <s:vendor>MAGIC BUDDIES</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0492/8149/9287/files/29.jpg?v=1705046250"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>MAGIC BUDDIES<br>
+        <strong>Type: </strong>water bottle<br>
+        <strong>Price: </strong>
+            15.90
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><strong>【Pre-Sale Order】- Product Ship in 30 Days.</strong></p>
+<p>·BPA-Free, Eco-friendly, Rust proof and Leak proof.  </p>
+<p>·Keep your drinks ice cold for 24 hours and hot for 12 hours. </p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://mymagicbuddies.com/products/8158983291031</id>
+      <title>Blue</title>
+      <s:price currency="USD">15.90</s:price>
+      <s:sku>MB-SP001A</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://mymagicbuddies.com/products/8158983291031</id>
+      <title>Black</title>
+      <s:price currency="USD">15.90</s:price>
+      <s:sku>MB-SP001B</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://mymagicbuddies.com/products/8158983291031</id>
+      <title>Purple</title>
+      <s:price currency="USD">15.90</s:price>
+      <s:sku>MB-SP001C</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://mymagicbuddies.com/products/8158983291031</id>
+      <title>Brown</title>
+      <s:price currency="USD">15.90</s:price>
+      <s:sku>MB-SP001D</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://mymagicbuddies.com/products/7469853671575</id>
+    <published>2022-06-29T22:43:25-07:00</published>
+    <updated>2022-06-29T22:43:25-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://mymagicbuddies.com/products/cm048"/>
+    <title>Vespa</title>
+    <s:type>Drinkware</s:type>
+    <s:vendor>MAGIC GLOBE</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0492/8149/9287/products/lg_item_1745_01.jpg?v=1656986624"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>MAGIC GLOBE<br>
+        <strong>Type: </strong>Drinkware<br>
+        <strong>Price: </strong>
+            29.95
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><span style="color: #ff8000;">Join Panpan on the great adventure across the country as his two wheel scooter moves the soul.</span></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>cup</s:tag>
+    <s:tag>Panpan</s:tag>
+    <s:tag>wheels</s:tag>
+    <s:variant>
+      <id>https://mymagicbuddies.com/products/7469853671575</id>
+      <title>Default Title</title>
+      <s:price currency="USD">29.95</s:price>
+      <s:sku>IN-SCC-CM048</s:sku>
+      <s:grams>363</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://mymagicbuddies.com/products/7469852983447</id>
+    <published>2022-06-27T01:31:30-07:00</published>
+    <updated>2022-06-27T01:31:30-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://mymagicbuddies.com/products/cm047"/>
+    <title>VW van</title>
+    <s:type>Drinkware</s:type>
+    <s:vendor>MAGIC GLOBE</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0492/8149/9287/products/lg_item_1744_01.jpg?v=1656986708"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>MAGIC GLOBE<br>
+        <strong>Type: </strong>Drinkware<br>
+        <strong>Price: </strong>
+            24.95
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><span style="color: #ff8000;">Taking a trip to the beach is a perfect day. But for Chip, a long waddle on the beach is life.</span></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Chip</s:tag>
+    <s:tag>wheels</s:tag>
+    <s:variant>
+      <id>https://mymagicbuddies.com/products/7469852983447</id>
+      <title>Default Title</title>
+      <s:price currency="USD">24.95</s:price>
+      <s:sku>IN-SCC-CM047</s:sku>
+      <s:grams>363</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://mymagicbuddies.com/products/7469848592535</id>
+    <published>2022-06-02T00:43:05-07:00</published>
+    <updated>2022-06-02T00:43:05-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://mymagicbuddies.com/products/cm045"/>
+    <title>#1 Daddy</title>
+    <s:type>Drinkware</s:type>
+    <s:vendor>MAGIC GLOBE</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0492/8149/9287/products/lg_item_1742_01.jpg?v=1656317172"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>MAGIC GLOBE<br>
+        <strong>Type: </strong>Drinkware<br>
+        <strong>Price: </strong>
+            24.95
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><span style="color: #d54d4d;">The father hippo is holding a championship trophy. Every kids has their NO.1 Daddy! Tell your father who's the best dad ever!</span><br></p>
+<p><span style="color: #ff8000; size: 12px;"><strong>* 300ml rainbow-colored glass with a decorated base</strong></span></p>
+<p><strong><span style="color: #ff8000; size: 12px;">* Looks like a snow globe</span></strong></p>
+<p><strong><span style="color: #ff8000; size: 12px;">* Use it as a wine glass and decor</span></strong></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Baobao</s:tag>
+    <s:tag>cup</s:tag>
+    <s:tag>father&apos;s day</s:tag>
+    <s:variant>
+      <id>https://mymagicbuddies.com/products/7469848592535</id>
+      <title>Default Title</title>
+      <s:price currency="USD">24.95</s:price>
+      <s:sku>IN-SCC-CM045</s:sku>
+      <s:grams>363</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://mymagicbuddies.com/products/7479635247255</id>
+    <published>2022-03-21T02:28:36-07:00</published>
+    <updated>2022-03-21T02:28:36-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://mymagicbuddies.com/products/cm042"/>
+    <title>Baobao Skater</title>
+    <s:type>Drinkware</s:type>
+    <s:vendor>MAGIC GLOBE</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0492/8149/9287/products/lg_item_1739_01.jpg?v=1651826495"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>MAGIC GLOBE<br>
+        <strong>Type: </strong>Drinkware<br>
+        <strong>Price: </strong>
+            24.95
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><span style="color: #ff8000;">A tent in the wilderness is where Baobao thrives, with a skateboard in tow. His radical moves wouldn’t be complete without a pinch of adventure.</span></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Baobao</s:tag>
+    <s:tag>Sports</s:tag>
+    <s:variant>
+      <id>https://mymagicbuddies.com/products/7479635247255</id>
+      <title>Default Title</title>
+      <s:price currency="USD">24.95</s:price>
+      <s:sku>IN-SCC-CM042</s:sku>
+      <s:grams>363</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://mymagicbuddies.com/products/7479639736471</id>
+    <published>2022-03-21T02:22:03-07:00</published>
+    <updated>2022-03-21T02:22:03-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://mymagicbuddies.com/products/cm043"/>
+    <title>Panpan Basketball</title>
+    <s:type>Drinkware</s:type>
+    <s:vendor>MAGIC GLOBE</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0492/8149/9287/products/lg_item_1740_01.jpg?v=1656986624"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>MAGIC GLOBE<br>
+        <strong>Type: </strong>Drinkware<br>
+        <strong>Price: </strong>
+            24.95
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><span style="color: #ff8000;">Panpan spends so much time on the court that his constant hunger is totally understandable! After games, he loves sharing sincere conversations over a yummy meal.</span></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Panpan</s:tag>
+    <s:tag>Sports</s:tag>
+    <s:variant>
+      <id>https://mymagicbuddies.com/products/7479639736471</id>
+      <title>Default Title</title>
+      <s:price currency="USD">24.95</s:price>
+      <s:sku>IN-SCC-CM043</s:sku>
+      <s:grams>363</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://mymagicbuddies.com/products/7479633838231</id>
+    <published>2022-03-21T02:06:30-07:00</published>
+    <updated>2022-03-21T02:06:30-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://mymagicbuddies.com/products/cm041"/>
+    <title>Teddi Baseball</title>
+    <s:type>Drinkware</s:type>
+    <s:vendor>MAGIC GLOBE</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0492/8149/9287/products/lg_item_1738_01.jpg?v=1656986684"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>MAGIC GLOBE<br>
+        <strong>Type: </strong>Drinkware<br>
+        <strong>Price: </strong>
+            24.95
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><span style="color: #ff8000;">Teddi is world-famous for his home runs and tight hugs. For Teddi, there’s nothing that practice, positivity, and a big bowl of popcorn can’t fix!</span></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Sports</s:tag>
+    <s:tag>Teddi</s:tag>
+    <s:variant>
+      <id>https://mymagicbuddies.com/products/7479633838231</id>
+      <title>Default Title</title>
+      <s:price currency="USD">24.95</s:price>
+      <s:sku>IN-SCC-CM041</s:sku>
+      <s:grams>363</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://mymagicbuddies.com/products/7479625515159</id>
+    <published>2022-03-21T01:57:41-07:00</published>
+    <updated>2022-03-21T01:57:41-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://mymagicbuddies.com/products/cm040"/>
+    <title>Toni Loves Donut</title>
+    <s:type>Drinkware</s:type>
+    <s:vendor>MAGIC GLOBE</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0492/8149/9287/products/lg_item_1737_01.jpg?v=1656986708"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>MAGIC GLOBE<br>
+        <strong>Type: </strong>Drinkware<br>
+        <strong>Price: </strong>
+            24.95
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><span style="color: #ff8000;">No matter how low you’re feeling, Toni is ready to cheer you up! A daring fashionista, Toni has just the  decorative donut skirt to say, “Thank You!”</span></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Thanks</s:tag>
+    <s:tag>Toni</s:tag>
+    <s:variant>
+      <id>https://mymagicbuddies.com/products/7479625515159</id>
+      <title>Default Title</title>
+      <s:price currency="USD">24.95</s:price>
+      <s:sku>IN-SCC-CM040</s:sku>
+      <s:grams>363</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://mymagicbuddies.com/products/7479614570647</id>
+    <published>2022-03-21T01:46:03-07:00</published>
+    <updated>2022-03-21T01:46:03-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://mymagicbuddies.com/products/cm039"/>
+    <title>Bebe Merci</title>
+    <s:type>Drinkware</s:type>
+    <s:vendor>MAGIC GLOBE</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0492/8149/9287/products/lg_item_1736_01.jpg?v=1651826504"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>MAGIC GLOBE<br>
+        <strong>Type: </strong>Drinkware<br>
+        <strong>Price: </strong>
+            24.95
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><span style="color: #ff8000;">Bebe might be full of mischief, but they always stop to say “Sorry,” and “Merci.” And as we speak, they’re off to their next adventure!</span></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Bebe</s:tag>
+    <s:tag>Thanks</s:tag>
+    <s:variant>
+      <id>https://mymagicbuddies.com/products/7479614570647</id>
+      <title>Default Title</title>
+      <s:price currency="USD">24.95</s:price>
+      <s:sku>IN-SCC-CM039</s:sku>
+      <s:grams>363</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://mymagicbuddies.com/products/7479602610327</id>
+    <published>2022-03-21T00:54:12-07:00</published>
+    <updated>2022-03-21T00:54:12-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://mymagicbuddies.com/products/cm036"/>
+    <title>Bonbon Carrot</title>
+    <s:type>Drinkware</s:type>
+    <s:vendor>MAGIC GLOBE</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0492/8149/9287/products/lg_item_1733_01.jpg?v=1651826549"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>MAGIC GLOBE<br>
+        <strong>Type: </strong>Drinkware<br>
+        <strong>Price: </strong>
+            19.90
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><span style="color: #ff8000;">You can be sure to find delicious carrot cake in Bonbon’s kitchen! A superb pastry chef with a quirky personality, they’re eager to try the latest restaurant in town.</span></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Bonbon</s:tag>
+    <s:tag>Easter</s:tag>
+    <s:variant>
+      <id>https://mymagicbuddies.com/products/7479602610327</id>
+      <title>Default Title</title>
+      <s:price currency="USD">19.90</s:price>
+      <s:sku>IN-SCC-CM036</s:sku>
+      <s:grams>363</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://mymagicbuddies.com/products/7363307405463</id>
+    <published>2022-01-10T22:46:16-08:00</published>
+    <updated>2022-01-10T22:46:16-08:00</updated>
+    <link rel="alternate" type="text/html" href="https://mymagicbuddies.com/products/cm034"/>
+    <title>Love Teddi</title>
+    <s:type>Drinkware</s:type>
+    <s:vendor>MAGIC GLOBE</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0492/8149/9287/products/lg_item_1731_01.jpg?v=1656986595"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>MAGIC GLOBE<br>
+        <strong>Type: </strong>Drinkware<br>
+        <strong>Price: </strong>
+            24.95
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><span style="color: #ff8000;">Put your heart in Teddi’s paws–they’re guaranteed to treasure it forever. With an open mind and warm soul, Teddi’s got a knack for making you feel special.</span></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>love</s:tag>
+    <s:tag>Teddi</s:tag>
+    <s:tag>Valentine</s:tag>
+    <s:variant>
+      <id>https://mymagicbuddies.com/products/7363307405463</id>
+      <title>Default Title</title>
+      <s:price currency="USD">24.95</s:price>
+      <s:sku>IN-SCC-CM034</s:sku>
+      <s:grams>363</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://mymagicbuddies.com/products/7276771115159</id>
+    <published>2021-11-16T00:27:08-08:00</published>
+    <updated>2021-11-16T00:27:08-08:00</updated>
+    <link rel="alternate" type="text/html" href="https://mymagicbuddies.com/products/cm029"/>
+    <title>Tree Baby with LED</title>
+    <s:type>Drinkware</s:type>
+    <s:vendor>MAGIC GLOBE</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0492/8149/9287/products/lg_item_1721_01.jpg?v=1656986708"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>MAGIC GLOBE<br>
+        <strong>Type: </strong>Drinkware<br>
+        <strong>Price: </strong>
+            29.95
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><span style="color: #ff8000;">Bebe loves mountains so much that they’ve found the best tree costume for this festive season! Let’s hope they finally get themselves off the naughty list this year.</span></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Bebe</s:tag>
+    <s:tag>Christmas</s:tag>
+    <s:variant>
+      <id>https://mymagicbuddies.com/products/7276771115159</id>
+      <title>Default Title</title>
+      <s:price currency="USD">29.95</s:price>
+      <s:sku>IN-SCC-CM029</s:sku>
+      <s:grams>363</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://mymagicbuddies.com/products/7276762398871</id>
+    <published>2021-11-16T00:00:38-08:00</published>
+    <updated>2021-11-16T00:00:38-08:00</updated>
+    <link rel="alternate" type="text/html" href="https://mymagicbuddies.com/products/cm028"/>
+    <title>Candy Elf</title>
+    <s:type>Drinkware</s:type>
+    <s:vendor>MAGIC GLOBE</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0492/8149/9287/products/lg_item_1722_01.jpg?v=1651826557"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>MAGIC GLOBE<br>
+        <strong>Type: </strong>Drinkware<br>
+        <strong>Price: </strong>
+            24.95
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><span style="color: #ff8000;">Ali has a heart of gold once you dig through his tough exterior. Underneath the sneaky tricks and bad boy vibes, Ali’s known to share his favorite desserts with loved ones.</span></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Ali</s:tag>
+    <s:tag>Christmas</s:tag>
+    <s:variant>
+      <id>https://mymagicbuddies.com/products/7276762398871</id>
+      <title>Default Title</title>
+      <s:price currency="USD">24.95</s:price>
+      <s:sku>IN-SCC-CM028</s:sku>
+      <s:grams>363</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://mymagicbuddies.com/products/7135090081943</id>
+    <published>2021-09-17T01:56:01-07:00</published>
+    <updated>2021-09-17T01:56:01-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://mymagicbuddies.com/products/cm026"/>
+    <title>Black Cat</title>
+    <s:type>Drinkware</s:type>
+    <s:vendor>MAGIC GLOBE</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0492/8149/9287/products/lg_item_1726_01.jpg?v=1651826545"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>MAGIC GLOBE<br>
+        <strong>Type: </strong>Drinkware<br>
+        <strong>Price: </strong>
+            24.95
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><span style="color: #d54d4d;">Black cat and dog are on the hunt for some sweets. Consider as a cute Halloween gift for kids or lovers!</span><br></p>
+<p><span style="color: #ff8000; size: 12px;"><strong>* 380ml sparkle-glass with a decorated base</strong></span></p>
+<p><strong><span style="color: #ff8000; size: 12px;">* Looks like a snow globe</span></strong></p>
+<p><strong><span style="color: #ff8000; size: 12px;">* Use it as a wine glass and decor</span></strong></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Button</s:tag>
+    <s:tag>halloween</s:tag>
+    <s:tag>Jing</s:tag>
+    <s:variant>
+      <id>https://mymagicbuddies.com/products/7135090081943</id>
+      <title>Default Title</title>
+      <s:price currency="USD">24.95</s:price>
+      <s:sku>IN-SCC-CM026</s:sku>
+      <s:grams>363</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://mymagicbuddies.com/products/6983283015831</id>
+    <published>2021-08-09T18:21:53-07:00</published>
+    <updated>2021-08-09T18:21:53-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://mymagicbuddies.com/products/cm022"/>
+    <title>Rainbow unicorn</title>
+    <s:type>Drinkware</s:type>
+    <s:vendor>MAGIC GLOBE</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0492/8149/9287/products/lg_item_1719_01.jpg?v=1656986653"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>MAGIC GLOBE<br>
+        <strong>Type: </strong>Drinkware<br>
+        <strong>Price: </strong>
+            24.95
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><span style="color: #ff8000;">A healing spirit with plenty of luck to spare, Sia effortlessly enchants wherever she goes. Sia often finds herself captivated by magical fairy tales in her peaceful forest.</span></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>animal</s:tag>
+    <s:tag>animals</s:tag>
+    <s:tag>Birthday</s:tag>
+    <s:tag>cup</s:tag>
+    <s:tag>Gift</s:tag>
+    <s:tag>mug</s:tag>
+    <s:tag>Sia</s:tag>
+    <s:variant>
+      <id>https://mymagicbuddies.com/products/6983283015831</id>
+      <title>Default Title</title>
+      <s:price currency="USD">24.95</s:price>
+      <s:sku>IN-SCC-CM022</s:sku>
+      <s:grams>363</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://mymagicbuddies.com/products/6983277117591</id>
+    <published>2021-08-09T18:21:06-07:00</published>
+    <updated>2021-08-09T18:21:06-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://mymagicbuddies.com/products/cm020"/>
+    <title>Panda in a box</title>
+    <s:type>Drinkware</s:type>
+    <s:vendor>MAGIC GLOBE</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0492/8149/9287/products/lg_item_1717_01.jpg?v=1656986624"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>MAGIC GLOBE<br>
+        <strong>Type: </strong>Drinkware<br>
+        <strong>Price: </strong>
+            24.95
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><span style="color: #ff8000;">Oh no! We lost Panpan again! A lover of hide and seek, Panpan only gives himself away with his giggles and unfortunately thunderous farts. Ready or not, here we come!</span></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>animal</s:tag>
+    <s:tag>animals</s:tag>
+    <s:tag>Birthday</s:tag>
+    <s:tag>Combo</s:tag>
+    <s:tag>cup</s:tag>
+    <s:tag>Gift</s:tag>
+    <s:tag>mug</s:tag>
+    <s:tag>Panpan</s:tag>
+    <s:variant>
+      <id>https://mymagicbuddies.com/products/6983277117591</id>
+      <title>Default Title</title>
+      <s:price currency="USD">24.95</s:price>
+      <s:sku>IN-SCC-CM020</s:sku>
+      <s:grams>363</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://mymagicbuddies.com/products/6983286882455</id>
+    <published>2021-08-09T18:16:50-07:00</published>
+    <updated>2021-08-09T18:16:50-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://mymagicbuddies.com/products/cm023"/>
+    <title>Baby Tiger with Balloon</title>
+    <s:type>Drinkware</s:type>
+    <s:vendor>MAGIC GLOBE</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0492/8149/9287/products/lg_item_1720_01.jpg?v=1651826476"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>MAGIC GLOBE<br>
+        <strong>Type: </strong>Drinkware<br>
+        <strong>Price: </strong>
+            24.95
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><span style="color: #ff8000;">Toni is always busy planning her next birthday party. A creative soul with plenty of hugs and jokes to go around, Toni is a ray of sunshine!</span></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Birthday</s:tag>
+    <s:tag>cup</s:tag>
+    <s:tag>Toni</s:tag>
+    <s:variant>
+      <id>https://mymagicbuddies.com/products/6983286882455</id>
+      <title>Default Title</title>
+      <s:price currency="USD">24.95</s:price>
+      <s:sku>IN-SCC-CM023</s:sku>
+      <s:grams>363</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://mymagicbuddies.com/products/6983261454487</id>
+    <published>2021-08-09T18:16:00-07:00</published>
+    <updated>2021-08-09T18:16:00-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://mymagicbuddies.com/products/cm018"/>
+    <title>Baby Dragon</title>
+    <s:type>Drinkware</s:type>
+    <s:vendor>MAGIC GLOBE</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0492/8149/9287/products/lg_item_1715_01.jpg?v=1651826465"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>MAGIC GLOBE<br>
+        <strong>Type: </strong>Drinkware<br>
+        <strong>Price: </strong>
+            24.95
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><span style="color: #ff8000;">Billi the Baby Dragon is anticipating some top notch gaming systems for his birthday this year! After opening presents, he will probably be making new friends at the beach with his winning personality.</span></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Billi</s:tag>
+    <s:tag>Birthday</s:tag>
+    <s:variant>
+      <id>https://mymagicbuddies.com/products/6983261454487</id>
+      <title>Default Title</title>
+      <s:price currency="USD">24.95</s:price>
+      <s:sku>IN-SCC-CM018</s:sku>
+      <s:grams>363</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://mymagicbuddies.com/products/5766331596951</id>
+    <published>2021-02-21T20:08:46-08:00</published>
+    <updated>2021-02-21T20:08:46-08:00</updated>
+    <link rel="alternate" type="text/html" href="https://mymagicbuddies.com/products/cm005"/>
+    <title>Penguin</title>
+    <s:type>Drinkware</s:type>
+    <s:vendor>MAGIC GLOBE</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0492/8149/9287/products/lg_item_1713_01.jpg?v=1656986653"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>MAGIC GLOBE<br>
+        <strong>Type: </strong>Drinkware<br>
+        <strong>Price: </strong>
+            24.95
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><span style="color: #ff8000;">Always expect the perfect gift from Chip! This attentive friend is counting down the days until Christmas, no matter what month it is.</span></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Chip</s:tag>
+    <s:tag>Christmas</s:tag>
+    <s:tag>cup</s:tag>
+    <s:tag>mug</s:tag>
+    <s:tag>Penguin</s:tag>
+    <s:variant>
+      <id>https://mymagicbuddies.com/products/5766331596951</id>
+      <title>Default Title</title>
+      <s:price currency="USD">24.95</s:price>
+      <s:sku>IN-SCC-CM005</s:sku>
+      <s:grams>363</s:grams>
+    </s:variant>
+  </entry>
+</feed>

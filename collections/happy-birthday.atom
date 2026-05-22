@@ -1,0 +1,260 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
+  <id>https://mymagicbuddies.com/collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="https://mymagicbuddies.com/collections/all"/>
+  <link rel="self" type="application/atom+xml" href="https://mymagicbuddies.com/collections/happy-birthday.atom"/>
+  <title>MAGIC GLOBE</title>
+  <updated>2021-08-09T18:21:53-07:00</updated>
+  <author>
+    <name>MAGIC GLOBE</name>
+  </author>
+  <entry>
+    <id>https://mymagicbuddies.com/products/6983283015831</id>
+    <published>2021-08-09T18:21:53-07:00</published>
+    <updated>2021-08-09T18:21:53-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://mymagicbuddies.com/products/cm022"/>
+    <title>Rainbow unicorn</title>
+    <s:type>Drinkware</s:type>
+    <s:vendor>MAGIC GLOBE</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0492/8149/9287/products/lg_item_1719_01.jpg?v=1656986653"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>MAGIC GLOBE<br>
+        <strong>Type: </strong>Drinkware<br>
+        <strong>Price: </strong>
+            24.95
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><span style="color: #ff8000;">A healing spirit with plenty of luck to spare, Sia effortlessly enchants wherever she goes. Sia often finds herself captivated by magical fairy tales in her peaceful forest.</span></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>animal</s:tag>
+    <s:tag>animals</s:tag>
+    <s:tag>Birthday</s:tag>
+    <s:tag>cup</s:tag>
+    <s:tag>Gift</s:tag>
+    <s:tag>mug</s:tag>
+    <s:tag>Sia</s:tag>
+    <s:variant>
+      <id>https://mymagicbuddies.com/products/6983283015831</id>
+      <title>Default Title</title>
+      <s:price currency="USD">24.95</s:price>
+      <s:sku>IN-SCC-CM022</s:sku>
+      <s:grams>363</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://mymagicbuddies.com/products/6983277117591</id>
+    <published>2021-08-09T18:21:06-07:00</published>
+    <updated>2021-08-09T18:21:06-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://mymagicbuddies.com/products/cm020"/>
+    <title>Panda in a box</title>
+    <s:type>Drinkware</s:type>
+    <s:vendor>MAGIC GLOBE</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0492/8149/9287/products/lg_item_1717_01.jpg?v=1656986624"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>MAGIC GLOBE<br>
+        <strong>Type: </strong>Drinkware<br>
+        <strong>Price: </strong>
+            24.95
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><span style="color: #ff8000;">Oh no! We lost Panpan again! A lover of hide and seek, Panpan only gives himself away with his giggles and unfortunately thunderous farts. Ready or not, here we come!</span></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>animal</s:tag>
+    <s:tag>animals</s:tag>
+    <s:tag>Birthday</s:tag>
+    <s:tag>Combo</s:tag>
+    <s:tag>cup</s:tag>
+    <s:tag>Gift</s:tag>
+    <s:tag>mug</s:tag>
+    <s:tag>Panpan</s:tag>
+    <s:variant>
+      <id>https://mymagicbuddies.com/products/6983277117591</id>
+      <title>Default Title</title>
+      <s:price currency="USD">24.95</s:price>
+      <s:sku>IN-SCC-CM020</s:sku>
+      <s:grams>363</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://mymagicbuddies.com/products/6983280689303</id>
+    <published>2021-08-09T18:20:42-07:00</published>
+    <updated>2021-08-09T18:20:42-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://mymagicbuddies.com/products/cm021"/>
+    <title>Flamingo cake</title>
+    <s:type>Drinkware</s:type>
+    <s:vendor>MAGIC GLOBE</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0492/8149/9287/products/lg_item_1718_01.jpg?v=1656986539"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>MAGIC GLOBE<br>
+        <strong>Type: </strong>Drinkware<br>
+        <strong>Price: </strong>
+            24.95
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><span style="color: #ff8000;">Do you ever want to have your flamingo cake and eat it too? This feathery royalty is ready for the wildest birthday party yet; you can’t eat the cake but you can definitely celebrate with it!</span></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>animal</s:tag>
+    <s:tag>animals</s:tag>
+    <s:tag>Birthday</s:tag>
+    <s:tag>Combo</s:tag>
+    <s:tag>cup</s:tag>
+    <s:tag>cupcake</s:tag>
+    <s:tag>Gift</s:tag>
+    <s:tag>mug</s:tag>
+    <s:variant>
+      <id>https://mymagicbuddies.com/products/6983280689303</id>
+      <title>Default Title</title>
+      <s:price currency="USD">24.95</s:price>
+      <s:sku>IN-SCC-CM021</s:sku>
+      <s:grams>363</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://mymagicbuddies.com/products/6983272267927</id>
+    <published>2021-08-09T18:19:10-07:00</published>
+    <updated>2021-08-09T18:19:10-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://mymagicbuddies.com/products/cm019"/>
+    <title>Cupcake baby</title>
+    <s:type>Drinkware</s:type>
+    <s:vendor>MAGIC GLOBE</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0492/8149/9287/products/lg_item_1716_01.jpg?v=1651826562"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>MAGIC GLOBE<br>
+        <strong>Type: </strong>Drinkware<br>
+        <strong>Price: </strong>
+            24.95
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><span style="color: #ff8000;">This cupcake loves birthdays more than anything. Whenever there’s a birthday, you can be sure the sprinkles are loaded and “Happy Birthday” is ready to be sung!</span></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>animal</s:tag>
+    <s:tag>animals</s:tag>
+    <s:tag>Birthday</s:tag>
+    <s:tag>Combo</s:tag>
+    <s:tag>Gift</s:tag>
+    <s:variant>
+      <id>https://mymagicbuddies.com/products/6983272267927</id>
+      <title>Default Title</title>
+      <s:price currency="USD">24.95</s:price>
+      <s:sku>IN-SCC-CM019</s:sku>
+      <s:grams>363</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://mymagicbuddies.com/products/6983286882455</id>
+    <published>2021-08-09T18:16:50-07:00</published>
+    <updated>2021-08-09T18:16:50-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://mymagicbuddies.com/products/cm023"/>
+    <title>Baby Tiger with Balloon</title>
+    <s:type>Drinkware</s:type>
+    <s:vendor>MAGIC GLOBE</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0492/8149/9287/products/lg_item_1720_01.jpg?v=1651826476"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>MAGIC GLOBE<br>
+        <strong>Type: </strong>Drinkware<br>
+        <strong>Price: </strong>
+            24.95
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><span style="color: #ff8000;">Toni is always busy planning her next birthday party. A creative soul with plenty of hugs and jokes to go around, Toni is a ray of sunshine!</span></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Birthday</s:tag>
+    <s:tag>cup</s:tag>
+    <s:tag>Toni</s:tag>
+    <s:variant>
+      <id>https://mymagicbuddies.com/products/6983286882455</id>
+      <title>Default Title</title>
+      <s:price currency="USD">24.95</s:price>
+      <s:sku>IN-SCC-CM023</s:sku>
+      <s:grams>363</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://mymagicbuddies.com/products/6983261454487</id>
+    <published>2021-08-09T18:16:00-07:00</published>
+    <updated>2021-08-09T18:16:00-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://mymagicbuddies.com/products/cm018"/>
+    <title>Baby Dragon</title>
+    <s:type>Drinkware</s:type>
+    <s:vendor>MAGIC GLOBE</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0492/8149/9287/products/lg_item_1715_01.jpg?v=1651826465"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>MAGIC GLOBE<br>
+        <strong>Type: </strong>Drinkware<br>
+        <strong>Price: </strong>
+            24.95
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><span style="color: #ff8000;">Billi the Baby Dragon is anticipating some top notch gaming systems for his birthday this year! After opening presents, he will probably be making new friends at the beach with his winning personality.</span></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Billi</s:tag>
+    <s:tag>Birthday</s:tag>
+    <s:variant>
+      <id>https://mymagicbuddies.com/products/6983261454487</id>
+      <title>Default Title</title>
+      <s:price currency="USD">24.95</s:price>
+      <s:sku>IN-SCC-CM018</s:sku>
+      <s:grams>363</s:grams>
+    </s:variant>
+  </entry>
+</feed>

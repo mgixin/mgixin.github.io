@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
+  <id>https://mymagicbuddies.com/collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="https://mymagicbuddies.com/collections/all"/>
+  <link rel="self" type="application/atom+xml" href="https://mymagicbuddies.com/collections/switch-buddies.atom"/>
+  <title>MAGIC GLOBE</title>
+  <updated>2023-07-06T00:49:01-07:00</updated>
+  <author>
+    <name>MAGIC GLOBE</name>
+  </author>
+  <entry>
+    <id>https://mymagicbuddies.com/products/8025514279063</id>
+    <published>2023-07-06T00:49:01-07:00</published>
+    <updated>2023-07-06T00:49:01-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://mymagicbuddies.com/products/bichon"/>
+    <title>Bichon</title>
+    <s:type>Drinkware</s:type>
+    <s:vendor>MAGIC GLOBE</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0492/8149/9287/files/2_912fb4e0-43dc-46a5-9300-95af5a964a28.jpg?v=1688017119"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>MAGIC GLOBE<br>
+        <strong>Type: </strong>Drinkware<br>
+        <strong>Price: </strong>
+            18.95
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><span style="color: #ff8000;">Indulge in the magical world of whimsy and charm with our Resin Teacup Bichon Decoration, a delightful fusion of artistry and canine elegance.</span></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>V2</s:tag>
+    <s:variant>
+      <id>https://mymagicbuddies.com/products/8025514279063</id>
+      <title>Default Title</title>
+      <s:price currency="USD">18.95</s:price>
+      <s:sku>IN-SCC-CM056</s:sku>
+      <s:grams>363</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://mymagicbuddies.com/products/7991565254807</id>
+    <published>2023-07-06T00:48:58-07:00</published>
+    <updated>2023-07-06T00:48:58-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://mymagicbuddies.com/products/corgi-with-little-duck"/>
+    <title>Corgi</title>
+    <s:type>Drinkware</s:type>
+    <s:vendor>MAGIC GLOBE</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0492/8149/9287/products/1_4b5aa671-f5e9-4be6-9d4c-20e186dc44c6.png?v=1681887601"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>MAGIC GLOBE<br>
+        <strong>Type: </strong>Drinkware<br>
+        <strong>Price: </strong>
+            18.95
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><span style="color: #ff8000;">The Corgi's perky ears, intelligent eyes, and sweet smile winning hearts with its adorable charm. Enjoy the "Corgi Time" well , embrace the loyalty and love!</span></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>V2</s:tag>
+    <s:variant>
+      <id>https://mymagicbuddies.com/products/7991565254807</id>
+      <title>Default Title</title>
+      <s:price currency="USD">18.95</s:price>
+      <s:sku>IN-SCC-CM054</s:sku>
+      <s:grams>363</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://mymagicbuddies.com/products/8025497239703</id>
+    <published>2023-07-06T00:48:56-07:00</published>
+    <updated>2023-07-06T00:48:56-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://mymagicbuddies.com/products/french-bulldog"/>
+    <title>French Bulldog</title>
+    <s:type>Drinkware</s:type>
+    <s:vendor>MAGIC GLOBE</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0492/8149/9287/files/3_e3af5bce-5f79-4146-87bc-7f78bde9cb58.jpg?v=1688011145"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>MAGIC GLOBE<br>
+        <strong>Type: </strong>Drinkware<br>
+        <strong>Price: </strong>
+            18.95
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><span style="color: #ff8000;">From its adorably wrinkled face to its compact yet sturdy frame, French Bulldog always remind you of the joy that our furry friends bring. Making it a cherished keepsake that will brighten your days and spark joy for years to come.</span></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>V2</s:tag>
+    <s:variant>
+      <id>https://mymagicbuddies.com/products/8025497239703</id>
+      <title>Default Title</title>
+      <s:price currency="USD">18.95</s:price>
+      <s:sku>IN-SCC-CM055</s:sku>
+      <s:grams>363</s:grams>
+    </s:variant>
+  </entry>
+</feed>

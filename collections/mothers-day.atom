@@ -1,0 +1,237 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
+  <id>https://mymagicbuddies.com/collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="https://mymagicbuddies.com/collections/all"/>
+  <link rel="self" type="application/atom+xml" href="https://mymagicbuddies.com/collections/mothers-day.atom"/>
+  <title>MAGIC GLOBE</title>
+  <updated>2021-02-28T23:28:00-08:00</updated>
+  <author>
+    <name>MAGIC GLOBE</name>
+  </author>
+  <entry>
+    <id>https://mymagicbuddies.com/products/6558777475223</id>
+    <published>2021-02-28T23:28:00-08:00</published>
+    <updated>2021-02-28T23:28:00-08:00</updated>
+    <link rel="alternate" type="text/html" href="https://mymagicbuddies.com/products/cm014"/>
+    <title>Best Love</title>
+    <s:type>Drinkware</s:type>
+    <s:vendor>MAGIC GLOBE</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0492/8149/9287/products/lg_item_1701_01.jpg?v=1651826508"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>MAGIC GLOBE<br>
+        <strong>Type: </strong>Drinkware<br>
+        <strong>Price: </strong>
+            19.95
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><span style="color: #ff8000;">Your the best part of my day! <br data-mce-fragment="1">So give your best to your loved one today!</span></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>love</s:tag>
+    <s:tag>mothers day</s:tag>
+    <s:variant>
+      <id>https://mymagicbuddies.com/products/6558777475223</id>
+      <title>Default Title</title>
+      <s:price currency="USD">19.95</s:price>
+      <s:sku>IN-SCC-CM014</s:sku>
+      <s:grams>363</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://mymagicbuddies.com/products/6558773379223</id>
+    <published>2021-02-28T23:28:00-08:00</published>
+    <updated>2021-02-28T23:28:00-08:00</updated>
+    <link rel="alternate" type="text/html" href="https://mymagicbuddies.com/products/cm017"/>
+    <title>Bear Love</title>
+    <s:type>Drinkware</s:type>
+    <s:vendor>MAGIC GLOBE</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0492/8149/9287/products/lg_item_1703_01.jpg?v=1651826499"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>MAGIC GLOBE<br>
+        <strong>Type: </strong>Drinkware<br>
+        <strong>Price: </strong>
+            19.95
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><span style="color: #ff8000;">Mama bear enjoys the occasional dance with baby bear to pass the time. With their fuzzy pink sweaters, these bears are officially the cutest color-coordinated duo.</span></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>mothers day</s:tag>
+    <s:variant>
+      <id>https://mymagicbuddies.com/products/6558773379223</id>
+      <title>Default Title</title>
+      <s:price currency="USD">19.95</s:price>
+      <s:sku>IN-SCC-CM017</s:sku>
+      <s:grams>363</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://mymagicbuddies.com/products/6558759387287</id>
+    <published>2021-02-28T23:27:59-08:00</published>
+    <updated>2021-02-28T23:27:59-08:00</updated>
+    <link rel="alternate" type="text/html" href="https://mymagicbuddies.com/products/cm016"/>
+    <title>Elephant Love</title>
+    <s:type>Drinkware</s:type>
+    <s:vendor>MAGIC GLOBE</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0492/8149/9287/products/lg_item_1700_01.jpg?v=1656986540"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>MAGIC GLOBE<br>
+        <strong>Type: </strong>Drinkware<br>
+        <strong>Price: </strong>
+            19.95
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><span style="color: #ff8000;">Let’s address the elephant in the room: sometimes you just need to be caressed like this baby elephant by its mama elephant. Settle in, it’s cuddle time!</span></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>mothers day</s:tag>
+    <s:variant>
+      <id>https://mymagicbuddies.com/products/6558759387287</id>
+      <title>Default Title</title>
+      <s:price currency="USD">19.95</s:price>
+      <s:sku>IN-SCC-CM016</s:sku>
+      <s:grams>363</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://mymagicbuddies.com/products/6558751850647</id>
+    <published>2021-02-28T23:27:59-08:00</published>
+    <updated>2021-02-28T23:27:59-08:00</updated>
+    <link rel="alternate" type="text/html" href="https://mymagicbuddies.com/products/cm012"/>
+    <title>Love</title>
+    <s:type>Drinkware</s:type>
+    <s:vendor>MAGIC GLOBE</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0492/8149/9287/products/lg_item_1704_01.jpg?v=1656986564"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>MAGIC GLOBE<br>
+        <strong>Type: </strong>Drinkware<br>
+        <strong>Price: </strong>
+            19.95
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><span style="color: #ff8000;">For all the beautiful gifts<br>in the world,<br>Love is the greatest.<br>Having a long life with you, that's the way I love it.</span></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>love</s:tag>
+    <s:tag>mothers day</s:tag>
+    <s:variant>
+      <id>https://mymagicbuddies.com/products/6558751850647</id>
+      <title>Default Title</title>
+      <s:price currency="USD">19.95</s:price>
+      <s:sku>IN-SCC-CM012</s:sku>
+      <s:grams>363</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://mymagicbuddies.com/products/6558735106199</id>
+    <published>2021-02-28T23:27:58-08:00</published>
+    <updated>2021-02-28T23:27:58-08:00</updated>
+    <link rel="alternate" type="text/html" href="https://mymagicbuddies.com/products/cm015"/>
+    <title>Love and Gift</title>
+    <s:type>Drinkware</s:type>
+    <s:vendor>MAGIC GLOBE</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0492/8149/9287/products/lg_item_1705_01.jpg?v=1656986564"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>MAGIC GLOBE<br>
+        <strong>Type: </strong>Drinkware<br>
+        <strong>Price: </strong>
+            19.95
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><span style="color: #ff8000;">Magic Globe exclusive big heart design. Show your love, by giving her or him  your big heart. Great gift for any that special day.</span></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>love</s:tag>
+    <s:tag>mothers day</s:tag>
+    <s:variant>
+      <id>https://mymagicbuddies.com/products/6558735106199</id>
+      <title>Default Title</title>
+      <s:price currency="USD">19.95</s:price>
+      <s:sku>IN-SCC-CM015</s:sku>
+      <s:grams>363</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://mymagicbuddies.com/products/6558717378711</id>
+    <published>2021-02-28T23:27:57-08:00</published>
+    <updated>2021-02-28T23:27:57-08:00</updated>
+    <link rel="alternate" type="text/html" href="https://mymagicbuddies.com/products/cm013"/>
+    <title>Sunflower Love</title>
+    <s:type>Drinkware</s:type>
+    <s:vendor>MAGIC GLOBE</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0492/8149/9287/products/lg_item_1702_01.jpg?v=1656986684"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>MAGIC GLOBE<br>
+        <strong>Type: </strong>Drinkware<br>
+        <strong>Price: </strong>
+            19.95
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><span style="color: #ff8000;">You plant with love,<br>make me grow.<br>Your love is shine and beautiful.<br>Just like a sunflower,<br>Our relation is deep and never over.</span></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>cup</s:tag>
+    <s:tag>mothers day</s:tag>
+    <s:variant>
+      <id>https://mymagicbuddies.com/products/6558717378711</id>
+      <title>Default Title</title>
+      <s:price currency="USD">19.95</s:price>
+      <s:sku>IN-SCC-CM013</s:sku>
+      <s:grams>363</s:grams>
+    </s:variant>
+  </entry>
+</feed>

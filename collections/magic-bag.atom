@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
+  <id>https://mymagicbuddies.com/collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="https://mymagicbuddies.com/collections/all"/>
+  <link rel="self" type="application/atom+xml" href="https://mymagicbuddies.com/collections/magic-bag.atom"/>
+  <title>MAGIC GLOBE</title>
+  <updated>2024-01-09T01:20:10-08:00</updated>
+  <author>
+    <name>MAGIC GLOBE</name>
+  </author>
+  <entry>
+    <id>https://mymagicbuddies.com/products/8159594610839</id>
+    <published>2024-01-09T01:20:10-08:00</published>
+    <updated>2024-01-09T01:20:10-08:00</updated>
+    <link rel="alternate" type="text/html" href="https://mymagicbuddies.com/products/magic-buddies-cotton-tote-bag"/>
+    <title>Magic Buddies Cotton Tote Bag</title>
+    <s:type>bag</s:type>
+    <s:vendor>MAGIC BUDDIES</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0492/8149/9287/files/43.jpg?v=1705047416"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>MAGIC BUDDIES<br>
+        <strong>Type: </strong>bag<br>
+        <strong>Price: </strong>
+            16.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p data-mce-fragment="1"><strong data-mce-fragment="1">【Pre-Sale Order】- Product Ship in 30 Days.</strong></p>
+<p data-mce-fragment="1">·Height 15.7'', Wide 19.7'', Bottom width 5.1''</p>
+<p data-mce-fragment="1">· Reusable, Sturdy, Big enough for your shopping, School, Grocery, Gym</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://mymagicbuddies.com/products/8159594610839</id>
+      <title>Toni</title>
+      <s:price currency="USD">16.99</s:price>
+      <s:sku>MB-Bag001A</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://mymagicbuddies.com/products/8159594610839</id>
+      <title>Teddi</title>
+      <s:price currency="USD">16.99</s:price>
+      <s:sku>MB-Bag001B</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://mymagicbuddies.com/products/8159594610839</id>
+      <title>Jing &amp; Button</title>
+      <s:price currency="USD">16.99</s:price>
+      <s:sku>MB-Bag001C</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+</feed>

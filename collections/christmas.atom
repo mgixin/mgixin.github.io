@@ -1,0 +1,501 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
+  <id>https://mymagicbuddies.com/collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="https://mymagicbuddies.com/collections/all"/>
+  <link rel="self" type="application/atom+xml" href="https://mymagicbuddies.com/collections/christmas.atom"/>
+  <title>MAGIC GLOBE</title>
+  <updated>2021-11-16T00:27:08-08:00</updated>
+  <author>
+    <name>MAGIC GLOBE</name>
+  </author>
+  <entry>
+    <id>https://mymagicbuddies.com/products/7276771115159</id>
+    <published>2021-11-16T00:27:08-08:00</published>
+    <updated>2021-11-16T00:27:08-08:00</updated>
+    <link rel="alternate" type="text/html" href="https://mymagicbuddies.com/products/cm029"/>
+    <title>Tree Baby with LED</title>
+    <s:type>Drinkware</s:type>
+    <s:vendor>MAGIC GLOBE</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0492/8149/9287/products/lg_item_1721_01.jpg?v=1656986708"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>MAGIC GLOBE<br>
+        <strong>Type: </strong>Drinkware<br>
+        <strong>Price: </strong>
+            29.95
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><span style="color: #ff8000;">Bebe loves mountains so much that they’ve found the best tree costume for this festive season! Let’s hope they finally get themselves off the naughty list this year.</span></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Bebe</s:tag>
+    <s:tag>Christmas</s:tag>
+    <s:variant>
+      <id>https://mymagicbuddies.com/products/7276771115159</id>
+      <title>Default Title</title>
+      <s:price currency="USD">29.95</s:price>
+      <s:sku>IN-SCC-CM029</s:sku>
+      <s:grams>363</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://mymagicbuddies.com/products/7266749644951</id>
+    <published>2021-11-16T00:00:52-08:00</published>
+    <updated>2021-11-16T00:00:52-08:00</updated>
+    <link rel="alternate" type="text/html" href="https://mymagicbuddies.com/products/cm027"/>
+    <title>Surfing Santa</title>
+    <s:type>Drinkware</s:type>
+    <s:vendor>MAGIC GLOBE</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0492/8149/9287/products/lg_item_1723_01.jpg?v=1656986684"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>MAGIC GLOBE<br>
+        <strong>Type: </strong>Drinkware<br>
+        <strong>Price: </strong>
+            24.95
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><span style="color: #ff8000;">Santa’s in need of some serious R &amp; R after a busy Christmas season this year. He’s ditching the sleigh for some sand, sun, and surfing; and he’s got just the right bathing suit for the occasion!</span></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Christmas</s:tag>
+    <s:variant>
+      <id>https://mymagicbuddies.com/products/7266749644951</id>
+      <title>Default Title</title>
+      <s:price currency="USD">24.95</s:price>
+      <s:sku>IN-SCC-CM027</s:sku>
+      <s:grams>363</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://mymagicbuddies.com/products/7276762398871</id>
+    <published>2021-11-16T00:00:38-08:00</published>
+    <updated>2021-11-16T00:00:38-08:00</updated>
+    <link rel="alternate" type="text/html" href="https://mymagicbuddies.com/products/cm028"/>
+    <title>Candy Elf</title>
+    <s:type>Drinkware</s:type>
+    <s:vendor>MAGIC GLOBE</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0492/8149/9287/products/lg_item_1722_01.jpg?v=1651826557"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>MAGIC GLOBE<br>
+        <strong>Type: </strong>Drinkware<br>
+        <strong>Price: </strong>
+            24.95
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><span style="color: #ff8000;">Ali has a heart of gold once you dig through his tough exterior. Underneath the sneaky tricks and bad boy vibes, Ali’s known to share his favorite desserts with loved ones.</span></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Ali</s:tag>
+    <s:tag>Christmas</s:tag>
+    <s:variant>
+      <id>https://mymagicbuddies.com/products/7276762398871</id>
+      <title>Default Title</title>
+      <s:price currency="USD">24.95</s:price>
+      <s:sku>IN-SCC-CM028</s:sku>
+      <s:grams>363</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://mymagicbuddies.com/products/5765691637911</id>
+    <published>2021-02-21T20:08:47-08:00</published>
+    <updated>2021-02-21T20:08:47-08:00</updated>
+    <link rel="alternate" type="text/html" href="https://mymagicbuddies.com/products/cm010"/>
+    <title>Deer</title>
+    <s:type>Drinkware</s:type>
+    <s:vendor>MAGIC GLOBE</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0492/8149/9287/products/lg_item_1707_01.jpg?v=1651826589"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>MAGIC GLOBE<br>
+        <strong>Type: </strong>Drinkware<br>
+        <strong>Price: </strong>
+            24.95
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><span style="color: #ff8000;">Santa's Reindeer is waiting for<br>Santa's calling while chilling under the <br>magical Christmas Tree.</span></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Christmas</s:tag>
+    <s:tag>cup</s:tag>
+    <s:tag>mug</s:tag>
+    <s:tag>Reindeer</s:tag>
+    <s:variant>
+      <id>https://mymagicbuddies.com/products/5765691637911</id>
+      <title>Default Title</title>
+      <s:price currency="USD">24.95</s:price>
+      <s:sku>IN-SCC-CM010</s:sku>
+      <s:grams>363</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://mymagicbuddies.com/products/5766338412695</id>
+    <published>2021-02-21T20:08:46-08:00</published>
+    <updated>2021-02-21T20:08:46-08:00</updated>
+    <link rel="alternate" type="text/html" href="https://mymagicbuddies.com/products/cm002"/>
+    <title>Santa with Bear</title>
+    <s:type>Drinkware</s:type>
+    <s:vendor>MAGIC GLOBE</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0492/8149/9287/products/lg_item_1711_01.jpg?v=1656986652"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>MAGIC GLOBE<br>
+        <strong>Type: </strong>Drinkware<br>
+        <strong>Price: </strong>
+            24.95
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><span style="color: #d54d4d;">Santa can send gifts to anyone, including a polar bear! Enjoy the warm Christmas time with Magic Globe. </span><br></p>
+<p><span style="color: #ff8000; size: 12px;"><strong>* 380ml sparkle-glass with a decorated base</strong></span></p>
+<p><strong><span style="color: #ff8000; size: 12px;">* Looks like a snow globe</span></strong></p>
+<p><strong><span style="color: #ff8000; size: 12px;">* Use it as a wine glass and decor</span></strong></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Christmas</s:tag>
+    <s:tag>cup</s:tag>
+    <s:tag>mug</s:tag>
+    <s:tag>Polar bear</s:tag>
+    <s:tag>Santa</s:tag>
+    <s:variant>
+      <id>https://mymagicbuddies.com/products/5766338412695</id>
+      <title>Default Title</title>
+      <s:price currency="USD">24.95</s:price>
+      <s:sku>IN-SCC-CM002</s:sku>
+      <s:grams>363</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://mymagicbuddies.com/products/5766331596951</id>
+    <published>2021-02-21T20:08:46-08:00</published>
+    <updated>2021-02-21T20:08:46-08:00</updated>
+    <link rel="alternate" type="text/html" href="https://mymagicbuddies.com/products/cm005"/>
+    <title>Penguin</title>
+    <s:type>Drinkware</s:type>
+    <s:vendor>MAGIC GLOBE</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0492/8149/9287/products/lg_item_1713_01.jpg?v=1656986653"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>MAGIC GLOBE<br>
+        <strong>Type: </strong>Drinkware<br>
+        <strong>Price: </strong>
+            24.95
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><span style="color: #ff8000;">Always expect the perfect gift from Chip! This attentive friend is counting down the days until Christmas, no matter what month it is.</span></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Chip</s:tag>
+    <s:tag>Christmas</s:tag>
+    <s:tag>cup</s:tag>
+    <s:tag>mug</s:tag>
+    <s:tag>Penguin</s:tag>
+    <s:variant>
+      <id>https://mymagicbuddies.com/products/5766331596951</id>
+      <title>Default Title</title>
+      <s:price currency="USD">24.95</s:price>
+      <s:sku>IN-SCC-CM005</s:sku>
+      <s:grams>363</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://mymagicbuddies.com/products/6024204157079</id>
+    <published>2021-02-21T20:08:45-08:00</published>
+    <updated>2021-02-21T20:08:45-08:00</updated>
+    <link rel="alternate" type="text/html" href="https://mymagicbuddies.com/products/cm003s"/>
+    <title>Gnome and Deer</title>
+    <s:type>Drinkware</s:type>
+    <s:vendor>MAGIC GLOBE</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0492/8149/9287/products/3.png?v=1656986542"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>MAGIC GLOBE<br>
+        <strong>Type: </strong>Drinkware<br>
+        <strong>Price: </strong>
+            45.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><span style="color: #ff8000;"> Get the perfect magical Christmas combo with our best selling styles.</span></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Christmas</s:tag>
+    <s:tag>Combo</s:tag>
+    <s:tag>cup</s:tag>
+    <s:tag>Gift</s:tag>
+    <s:tag>Gnome</s:tag>
+    <s:tag>mug</s:tag>
+    <s:tag>Reindeer</s:tag>
+    <s:variant>
+      <id>https://mymagicbuddies.com/products/6024204157079</id>
+      <title>Default Title</title>
+      <s:price currency="USD">45.00</s:price>
+      <s:sku>Set C</s:sku>
+      <s:grams>726</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://mymagicbuddies.com/products/6024199536791</id>
+    <published>2021-02-21T20:08:44-08:00</published>
+    <updated>2021-02-21T20:08:44-08:00</updated>
+    <link rel="alternate" type="text/html" href="https://mymagicbuddies.com/products/cm002s"/>
+    <title>Stocking and Cupcake</title>
+    <s:type>Drinkware</s:type>
+    <s:vendor>MAGIC GLOBE</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0492/8149/9287/products/2.png?v=1656986687"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>MAGIC GLOBE<br>
+        <strong>Type: </strong>Drinkware<br>
+        <strong>Price: </strong>
+            45.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><span style="color: #ff8000;">Get the perfect magical Christmas combo with our best selling styles.</span></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>candy cane</s:tag>
+    <s:tag>Christmas</s:tag>
+    <s:tag>Combo</s:tag>
+    <s:tag>cup</s:tag>
+    <s:tag>cupcake</s:tag>
+    <s:tag>Gift</s:tag>
+    <s:tag>mug</s:tag>
+    <s:tag>stocking</s:tag>
+    <s:variant>
+      <id>https://mymagicbuddies.com/products/6024199536791</id>
+      <title>Default Title</title>
+      <s:price currency="USD">45.00</s:price>
+      <s:sku>Set B</s:sku>
+      <s:grams>726</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://mymagicbuddies.com/products/6024188592279</id>
+    <published>2021-02-21T20:08:43-08:00</published>
+    <updated>2021-02-21T20:08:43-08:00</updated>
+    <link rel="alternate" type="text/html" href="https://mymagicbuddies.com/products/cm001s"/>
+    <title>Santa and Penguin</title>
+    <s:type>Drinkware</s:type>
+    <s:vendor>MAGIC GLOBE</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0492/8149/9287/products/1.png?v=1656986656"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>MAGIC GLOBE<br>
+        <strong>Type: </strong>Drinkware<br>
+        <strong>Price: </strong>
+            45.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><span style="color: #ff8000;">Get the perfect magical Christmas combo with our best selling styles.</span></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Christmas</s:tag>
+    <s:tag>Combo</s:tag>
+    <s:tag>cup</s:tag>
+    <s:tag>Gift</s:tag>
+    <s:tag>mug</s:tag>
+    <s:tag>Penguin</s:tag>
+    <s:tag>Polar bear</s:tag>
+    <s:tag>Santa</s:tag>
+    <s:variant>
+      <id>https://mymagicbuddies.com/products/6024188592279</id>
+      <title>Default Title</title>
+      <s:price currency="USD">45.00</s:price>
+      <s:sku>Set A</s:sku>
+      <s:grams>726</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://mymagicbuddies.com/products/6024159985815</id>
+    <published>2021-02-21T20:08:43-08:00</published>
+    <updated>2021-02-21T20:08:43-08:00</updated>
+    <link rel="alternate" type="text/html" href="https://mymagicbuddies.com/products/cm008"/>
+    <title>Stocking</title>
+    <s:type>Drinkware</s:type>
+    <s:vendor>MAGIC GLOBE</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0492/8149/9287/products/lg_item_1714_01.jpg?v=1656986652"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>MAGIC GLOBE<br>
+        <strong>Type: </strong>Drinkware<br>
+        <strong>Price: </strong>
+            24.95
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><span style="color: #ff8000;">Christmas time is so dear.<br>So we're sending you some cheer.<br>Open your stocking and grab your gifts!</span></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Christmas</s:tag>
+    <s:tag>cup</s:tag>
+    <s:tag>mug</s:tag>
+    <s:tag>stocking</s:tag>
+    <s:variant>
+      <id>https://mymagicbuddies.com/products/6024159985815</id>
+      <title>Default Title</title>
+      <s:price currency="USD">24.95</s:price>
+      <s:sku>IN-SCC-CM008</s:sku>
+      <s:grams>363</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://mymagicbuddies.com/products/6024140882071</id>
+    <published>2021-02-21T20:08:42-08:00</published>
+    <updated>2021-02-21T20:08:42-08:00</updated>
+    <link rel="alternate" type="text/html" href="https://mymagicbuddies.com/products/cm009"/>
+    <title>Cupcake</title>
+    <s:type>Drinkware</s:type>
+    <s:vendor>MAGIC GLOBE</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0492/8149/9287/products/lg_item_1708_01.jpg?v=1651826566"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>MAGIC GLOBE<br>
+        <strong>Type: </strong>Drinkware<br>
+        <strong>Price: </strong>
+            24.95
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><span style="color: #ff8000;">Guessing Santa loves cupcake or cookies?<br>Oh, he loves both!<br>With this little sweet cupcake design, enjoy a magical Christmas!</span></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>candy cane</s:tag>
+    <s:tag>Christmas</s:tag>
+    <s:tag>cup</s:tag>
+    <s:tag>cupcake</s:tag>
+    <s:tag>mug</s:tag>
+    <s:variant>
+      <id>https://mymagicbuddies.com/products/6024140882071</id>
+      <title>Default Title</title>
+      <s:price currency="USD">24.95</s:price>
+      <s:sku>IN-SCC-CM009</s:sku>
+      <s:grams>363</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://mymagicbuddies.com/products/6021439029399</id>
+    <published>2021-02-21T20:08:41-08:00</published>
+    <updated>2021-02-21T20:08:41-08:00</updated>
+    <link rel="alternate" type="text/html" href="https://mymagicbuddies.com/products/cm011"/>
+    <title>Gnome</title>
+    <s:type>Drinkware</s:type>
+    <s:vendor>MAGIC GLOBE</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0492/8149/9287/products/lg_item_1706_01.jpg?v=1656986539"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>MAGIC GLOBE<br>
+        <strong>Type: </strong>Drinkware<br>
+        <strong>Price: </strong>
+            24.95
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><span style="color: #ff8000;"> "Usually I am a lawn ornament!"</span></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Christmas</s:tag>
+    <s:tag>cup</s:tag>
+    <s:tag>Gnome</s:tag>
+    <s:tag>mug</s:tag>
+    <s:variant>
+      <id>https://mymagicbuddies.com/products/6021439029399</id>
+      <title>Default Title</title>
+      <s:price currency="USD">24.95</s:price>
+      <s:sku>IN-SCC-CM011</s:sku>
+      <s:grams>363</s:grams>
+    </s:variant>
+  </entry>
+</feed>

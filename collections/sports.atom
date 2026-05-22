@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
+  <id>https://mymagicbuddies.com/collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="https://mymagicbuddies.com/collections/all"/>
+  <link rel="self" type="application/atom+xml" href="https://mymagicbuddies.com/collections/sports.atom"/>
+  <title>MAGIC GLOBE</title>
+  <updated>2022-03-21T02:28:36-07:00</updated>
+  <author>
+    <name>MAGIC GLOBE</name>
+  </author>
+  <entry>
+    <id>https://mymagicbuddies.com/products/7479635247255</id>
+    <published>2022-03-21T02:28:36-07:00</published>
+    <updated>2022-03-21T02:28:36-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://mymagicbuddies.com/products/cm042"/>
+    <title>Baobao Skater</title>
+    <s:type>Drinkware</s:type>
+    <s:vendor>MAGIC GLOBE</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0492/8149/9287/products/lg_item_1739_01.jpg?v=1651826495"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>MAGIC GLOBE<br>
+        <strong>Type: </strong>Drinkware<br>
+        <strong>Price: </strong>
+            24.95
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><span style="color: #ff8000;">A tent in the wilderness is where Baobao thrives, with a skateboard in tow. His radical moves wouldn’t be complete without a pinch of adventure.</span></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Baobao</s:tag>
+    <s:tag>Sports</s:tag>
+    <s:variant>
+      <id>https://mymagicbuddies.com/products/7479635247255</id>
+      <title>Default Title</title>
+      <s:price currency="USD">24.95</s:price>
+      <s:sku>IN-SCC-CM042</s:sku>
+      <s:grams>363</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://mymagicbuddies.com/products/7479639736471</id>
+    <published>2022-03-21T02:22:03-07:00</published>
+    <updated>2022-03-21T02:22:03-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://mymagicbuddies.com/products/cm043"/>
+    <title>Panpan Basketball</title>
+    <s:type>Drinkware</s:type>
+    <s:vendor>MAGIC GLOBE</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0492/8149/9287/products/lg_item_1740_01.jpg?v=1656986624"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>MAGIC GLOBE<br>
+        <strong>Type: </strong>Drinkware<br>
+        <strong>Price: </strong>
+            24.95
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><span style="color: #ff8000;">Panpan spends so much time on the court that his constant hunger is totally understandable! After games, he loves sharing sincere conversations over a yummy meal.</span></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Panpan</s:tag>
+    <s:tag>Sports</s:tag>
+    <s:variant>
+      <id>https://mymagicbuddies.com/products/7479639736471</id>
+      <title>Default Title</title>
+      <s:price currency="USD">24.95</s:price>
+      <s:sku>IN-SCC-CM043</s:sku>
+      <s:grams>363</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://mymagicbuddies.com/products/7479633838231</id>
+    <published>2022-03-21T02:06:30-07:00</published>
+    <updated>2022-03-21T02:06:30-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://mymagicbuddies.com/products/cm041"/>
+    <title>Teddi Baseball</title>
+    <s:type>Drinkware</s:type>
+    <s:vendor>MAGIC GLOBE</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0492/8149/9287/products/lg_item_1738_01.jpg?v=1656986684"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>MAGIC GLOBE<br>
+        <strong>Type: </strong>Drinkware<br>
+        <strong>Price: </strong>
+            24.95
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><span style="color: #ff8000;">Teddi is world-famous for his home runs and tight hugs. For Teddi, there’s nothing that practice, positivity, and a big bowl of popcorn can’t fix!</span></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Sports</s:tag>
+    <s:tag>Teddi</s:tag>
+    <s:variant>
+      <id>https://mymagicbuddies.com/products/7479633838231</id>
+      <title>Default Title</title>
+      <s:price currency="USD">24.95</s:price>
+      <s:sku>IN-SCC-CM041</s:sku>
+      <s:grams>363</s:grams>
+    </s:variant>
+  </entry>
+</feed>

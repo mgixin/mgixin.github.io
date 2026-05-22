@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
+  <id>https://mymagicbuddies.com/collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="https://mymagicbuddies.com/collections/all"/>
+  <link rel="self" type="application/atom+xml" href="https://mymagicbuddies.com/collections/halloween.atom"/>
+  <title>MAGIC GLOBE</title>
+  <updated>2021-09-17T01:56:01-07:00</updated>
+  <author>
+    <name>MAGIC GLOBE</name>
+  </author>
+  <entry>
+    <id>https://mymagicbuddies.com/products/7135090081943</id>
+    <published>2021-09-17T01:56:01-07:00</published>
+    <updated>2021-09-17T01:56:01-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://mymagicbuddies.com/products/cm026"/>
+    <title>Black Cat</title>
+    <s:type>Drinkware</s:type>
+    <s:vendor>MAGIC GLOBE</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0492/8149/9287/products/lg_item_1726_01.jpg?v=1651826545"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>MAGIC GLOBE<br>
+        <strong>Type: </strong>Drinkware<br>
+        <strong>Price: </strong>
+            24.95
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><span style="color: #d54d4d;">Black cat and dog are on the hunt for some sweets. Consider as a cute Halloween gift for kids or lovers!</span><br></p>
+<p><span style="color: #ff8000; size: 12px;"><strong>* 380ml sparkle-glass with a decorated base</strong></span></p>
+<p><strong><span style="color: #ff8000; size: 12px;">* Looks like a snow globe</span></strong></p>
+<p><strong><span style="color: #ff8000; size: 12px;">* Use it as a wine glass and decor</span></strong></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Button</s:tag>
+    <s:tag>halloween</s:tag>
+    <s:tag>Jing</s:tag>
+    <s:variant>
+      <id>https://mymagicbuddies.com/products/7135090081943</id>
+      <title>Default Title</title>
+      <s:price currency="USD">24.95</s:price>
+      <s:sku>IN-SCC-CM026</s:sku>
+      <s:grams>363</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://mymagicbuddies.com/products/7135008161943</id>
+    <published>2021-09-17T01:51:15-07:00</published>
+    <updated>2021-09-17T01:51:15-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://mymagicbuddies.com/products/cm024"/>
+    <title>Boo</title>
+    <s:type>Drinkware</s:type>
+    <s:vendor>MAGIC GLOBE</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0492/8149/9287/products/lg_item_1724_01.jpg?v=1651826553"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>MAGIC GLOBE<br>
+        <strong>Type: </strong>Drinkware<br>
+        <strong>Price: </strong>
+            24.95
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><span style="color: #d54d4d;">Boo's just here to make your drink a little spookier (and a lot cuter!). Don’t expect to be spooked for long though, her "boo!"s are often followed by carefree giggles.</span>
+<p><span style="color: #ff8000; size: 12px;"><strong>* 380ml sparkle-glass with a decorated base</strong></span></p>
+<p><strong><span style="color: #ff8000; size: 12px;">* Looks like a snow globe</span></strong></p>
+<p><strong><span style="color: #ff8000; size: 12px;">* Use it as a wine glass and decor</span></strong></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>halloween</s:tag>
+    <s:variant>
+      <id>https://mymagicbuddies.com/products/7135008161943</id>
+      <title>Default Title</title>
+      <s:price currency="USD">24.95</s:price>
+      <s:sku>IN-SCC-CM024</s:sku>
+      <s:grams>363</s:grams>
+    </s:variant>
+  </entry>
+</feed>
